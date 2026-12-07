@@ -885,3 +885,4 @@ dropgalaxy.com##+js(abort-current-script, atob, /popundersPerIP[\s\S]*?(Date|cre
 dropgalaxy.*##+js(trusted-replace-node-text, script, false;, true;, condition, rundirectad)
 dropgalaxy.*##+js(trusted-replace-node-text, script, /\.cloudfront\.net|window\.open/g, false)
 fetchpik.com##^script:has-text(googlesyndication)
+bestcam.tv##+js(abort-current-script, document.querySelectorAll, popMagic)
