@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Full
 ! Description: Blocks major ad-servers, trackers, malware, fake download links, cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, sharing, Google Chromecast, popup chats, post widgets, like widgets, comments, service workers, news widgets, JavaScript and CSS maps, PWA install banners, Webmanifests, SWF objects
-! Version: 3.0.7660
-! Last modified: 2026-12-07T18:17:00.440+01:00
+! Version: 3.0.7661
+! Last modified: 2026-12-07T18:17:55.951+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 9433
+! Entries: 9434
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -8272,6 +8272,7 @@ github.com##img.js-gh-image-fallback:style(background-color: transparent !import
 abyssplayer.com##+js(abort-on-stack-trace, HTMLElement.prototype.click, _0x)
 abyssplayer.com##+js(abort-on-stack-trace, String.prototype.charAt, $0)
 abyssplayer.com##+js(if, !abyss.to, 1)
+abyssplayer.com##+js(nowoif, !abyss.to, 1)
 abyssplayer.com##+js(set-constant, isClick, true)
 abyssplayer.com##+js(set-constant, urls, [])
 academia.edu##body:style(overflow: auto!important;)
