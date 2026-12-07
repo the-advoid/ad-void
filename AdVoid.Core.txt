@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Core
 ! Description: 🛡️ An efficient ad-block filter list that blocks ads, trackers, malware, phishing, and a wide range of Web annoyances - from cookie banners and pop-ups to fake links and intrusive widgets. 👾
-! Version: 3.0.5721
-! Last modified: 2026-12-07T17:37:45.405+01:00
+! Version: 3.0.5722
+! Last modified: 2026-12-07T18:07:19.920+01:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 7110
+! Entries: 7111
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -4512,6 +4512,7 @@ trekkie*.js^$script
 ||google.com^*/fastbutton?$frame,3p
 ||linkedin.com/tscp-serving/dtag^$frame
 ||mp3y.info/*.php^$frame
+||porndude.tv/iframe.html^$frame
 ||xnxx.army/click/$frame
 
 ! {@17} Files (site) - RegExp
