@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Core
 ! Description: 🛡️ An efficient ad-block filter list that blocks ads, trackers, malware, phishing, and a wide range of Web annoyances - from cookie banners and pop-ups to fake links and intrusive widgets. 👾
-! Version: 3.0.5722
-! Last modified: 2026-12-07T18:07:19.920+01:00
+! Version: 3.0.5723
+! Last modified: 2026-12-07T18:07:55.414+01:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 7111
+! Entries: 7112
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -5855,6 +5855,7 @@ balkanjizz.com##.cus-slider
 bang-movies.com##.container + center
 bbc.com##.bbccom_advert
 beemtube.com##.overspot
+bestcam.tv##section.koukoku-section
 bleepingcomputer.com##.bc_guide
 bleepingcomputer.com##.cz-toa-wrapp
 bleepingcomputer.com##.s-ou-wrap
