@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Addon.NoAnnoyances
 ! Description: Blocks site annoyances like cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, app install banners, countdowns, etc.
-! Version: 2.0.1623
-! Last modified: 2026-11-27T21:21:01.321+01:00
+! Version: 2.0.1624
+! Last modified: 2026-12-07T18:16:29.629+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 1506
+! Entries: 1507
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -1426,6 +1426,7 @@ player.videasy.*##+js(prevent-addEventListener, contextmenu)
 playmogo.com##+js(prevent-addEventListener, contextmenu)
 playmogo.com##+js(set-constant, console.clear, undefined)
 plex.tv##+js(set-cookie, plex_tv_cookie_consent, 2)
+porndude.tv##+js(prevent-addEventListener, contextmenu)
 quillbot.com##+js(set-local-storage-item, gcSurveyMonkeyShown, true)
 quillbot.com##+js(set-local-storage-item, mode-quills, $remove$)
 quillbot.com##+js(set-local-storage-item, showPrivacyBannerNov2023, false)
