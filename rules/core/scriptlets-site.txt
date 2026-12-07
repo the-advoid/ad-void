@@ -886,3 +886,4 @@ dropgalaxy.*##+js(trusted-replace-node-text, script, false;, true;, condition, r
 dropgalaxy.*##+js(trusted-replace-node-text, script, /\.cloudfront\.net|window\.open/g, false)
 fetchpik.com##^script:has-text(googlesyndication)
 bestcam.tv##+js(abort-current-script, document.querySelectorAll, popMagic)
+abyssplayer.com##+js(nowoif, !abyss.to, 1)
