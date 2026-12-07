@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Core
 ! Description: 🛡️ An efficient ad-block filter list that blocks ads, trackers, malware, phishing, and a wide range of Web annoyances - from cookie banners and pop-ups to fake links and intrusive widgets. 👾
-! Version: 3.0.5717
-! Last modified: 2026-11-29T22:55:28.267+01:00
+! Version: 3.0.5718
+! Last modified: 2026-12-07T16:59:00.289+01:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 7110
+! Entries: 7111
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -4286,6 +4286,7 @@ _pagespeed_beacon?$xhr
 /wp-content/plugins/wp-ad-guru/*$script,css
 /wp2leads/*/*.js^$script
 /wpm@*/web-pixel-$script,frame
+/wpr-beacon.min.js^$script
 /ws-tracking.js^$script
 /www/delivery/*$script
 /www/delivery/cl.php^
