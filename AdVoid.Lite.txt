@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Lite
 ! Description: 🌱 A lightweight ad-block filter list that blocks the most common ad servers, trackers, and malware - delivering fast, minimal protection with low overhead. Perfect for mobile, low-power devices, or users who want a simple baseline shield. ⚡
-! Version: 1.0.791
-! Last modified: 2026-11-27T21:37:15.872+01:00
+! Version: 1.0.792
+! Last modified: 2026-12-07T17:25:14.801+01:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 6099
+! Entries: 6101
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -535,6 +535,7 @@
 ||chefishoani.com^
 ||chepsigrade.pro^
 ||cheqzone.com^
+||chestgoingpunch.com^
 ||chikidiki.ru^
 ||childlikeform.com^
 ||childrenplacidityconclusion.com^
@@ -4225,6 +4226,7 @@ _pagespeed_beacon?$xhr
 /wp-content/plugins/wp-ad-guru/*$script,css
 /wp2leads/*/*.js^$script
 /wpm@*/web-pixel-$script,frame
+/wpr-beacon.min.js^$script
 /ws-tracking.js^$script
 /www/delivery/*$script
 /www/delivery/cl.php^
