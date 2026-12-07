@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Full
 ! Description: Blocks major ad-servers, trackers, malware, fake download links, cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, sharing, Google Chromecast, popup chats, post widgets, like widgets, comments, service workers, news widgets, JavaScript and CSS maps, PWA install banners, Webmanifests, SWF objects
-! Version: 3.0.7658
-! Last modified: 2026-12-07T18:12:45.429+01:00
+! Version: 3.0.7659
+! Last modified: 2026-12-07T18:16:34.940+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 9431
+! Entries: 9432
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -9371,6 +9371,7 @@ player.videasy.*##+js(prevent-addEventListener, contextmenu)
 playmogo.com##+js(prevent-addEventListener, contextmenu)
 playmogo.com##+js(set-constant, console.clear, undefined)
 plex.tv##+js(set-cookie, plex_tv_cookie_consent, 2)
+porndude.tv##+js(prevent-addEventListener, contextmenu)
 quillbot.com##+js(set-local-storage-item, gcSurveyMonkeyShown, true)
 quillbot.com##+js(set-local-storage-item, mode-quills, $remove$)
 quillbot.com##+js(set-local-storage-item, showPrivacyBannerNov2023, false)
