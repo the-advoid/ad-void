@@ -657,7 +657,7 @@ After adoption, that number rose to ~**4,240** rule commits per month (+**1,104.
 
 ## Alternative Sources
 
-Besides [**this repository**](https://github.com/the-advoid/ad-void/), `AdVoid` is also listed on the [**filterlists.com**](https://filterlists.com/) website.
+Besides [**this repository**](https://github.com/the-advoid/ad-void/), `AdVoid` is also listed on the [**filterlists.com**](https://filterlists.com) and [**netguide.io**](https://netguide.io/en/lists/?q=advoid) websites.
 
 <br>
 
