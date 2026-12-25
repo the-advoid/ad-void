@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Addon.NoAnnoyances
 ! Description: Blocks site annoyances like cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, app install banners, countdowns, etc.
-! Version: 2.0.1626
-! Last modified: 2026-12-25T16:33:07.516+01:00
+! Version: 2.0.1627
+! Last modified: 2026-12-25T16:37:24.388+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 1509
+! Entries: 1510
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -1490,6 +1490,7 @@ tenforums.com##body:style(overflow: auto !important;)
 theguardian.com##+js(remove-class, sp-message-open, html.sp-message-open)
 theguardian.com##+js(set-local-storage-item, gu.history.dailyArticleCount, $remove$)
 theguardian.com##+js(set-local-storage-item, gu.history.weeklyArticleCount, $remove$)
+thetechbasket.com##body:style(overflow: auto !important;)
 thetvdb.com##body:style(overflow: auto !important;)
 theverge.com##+js(addEventListener-defuser, scroll)
 theverge.com##+js(remove-cookie, blaize_tracking_id)
