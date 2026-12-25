@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Lite
 ! Description: 🌱 A lightweight ad-block filter list that blocks the most common ad servers, trackers, and malware - delivering fast, minimal protection with low overhead. Perfect for mobile, low-power devices, or users who want a simple baseline shield. ⚡
-! Version: 1.0.793
-! Last modified: 2026-12-07T18:22:42.168+01:00
+! Version: 1.0.794
+! Last modified: 2026-12-25T16:35:08.436+01:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 6102
+! Entries: 6105
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -3039,6 +3039,7 @@
 ||analytics.getshogun.com^
 ||analytics.google.com^$3p
 ||analytics.htmedia.in^
+||analytics.kaggle.io^
 ||analytics.mobile.yandex.net^
 ||analytics.mouthshut.com^
 ||analytics.oneplus.cn^
@@ -3776,6 +3777,7 @@ _pagespeed_beacon?$xhr
 ||i.posthog.com/*ip=$xhr
 ||imdb.com/api/_ajax/metrics/$xhr
 ||intake-analytics.wikimedia.org^$xhr
+||kaggle.com/api/i/diagnostics.metricsservice^$xhr
 ||linkedin.com/li/track$xhr
 ||linkedin.com/li/tscp/sct^$xhr
 ||linkedin.com/platform-telemetry/$xhr
@@ -5243,6 +5245,7 @@ zoneid=
 ##.mobileadunit
 ##.mod_ad_container
 ##.mod_ads_balloon
+##.module--ad
 ##.mug-ad
 ##.mv-ad-box
 ##.nad_only_desktop
