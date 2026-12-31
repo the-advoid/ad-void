@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Full
 ! Description: Blocks major ad-servers, trackers, malware, fake download links, cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, sharing, Google Chromecast, popup chats, post widgets, like widgets, comments, service workers, news widgets, JavaScript and CSS maps, PWA install banners, Webmanifests, SWF objects
-! Version: 3.0.7676
-! Last modified: 2026-12-31T19:07:26.257+01:00
+! Version: 3.0.7677
+! Last modified: 2026-12-31T21:08:08.428+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 9448
+! Entries: 9449
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -7145,6 +7145,7 @@ zoneid=
 ##.share_box
 ##.share_btn
 ##.share_button_toolbox
+##.share_buttons
 ##.share_link
 ##.share_w
 ##.shareaholic-canvas
