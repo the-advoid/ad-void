@@ -3,11 +3,11 @@
 ! {@!}
 ! Title: AdVoid.Addon.NoAnnoyances
 ! Description: Blocks site annoyances like cookie-consent banners, pop-ups, modals, push notifications, survey, newsletter and subscribe pop-ups, app install banners, countdowns, etc.
-! Version: 2.0.1627
-! Last modified: 2026-12-25T16:37:24.388+01:00
+! Version: 2.0.1628
+! Last modified: 2026-12-31T18:51:54.526+01:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/the-advoid/ad-void
-! Entries: 1510
+! Entries: 1511
 ! Author: Igor Dimitrijević (@igorskyflyer)
 ! GitHub issues: https://github.com/the-advoid/ad-void/issues
 ! GitHub pull requests: https://github.com/the-advoid/ad-void/pulls
@@ -1236,6 +1236,7 @@ codesandbox.io##+js(remove-class, force--consent|show--consent, html)
 community.oneplus.com##+js(set-constant, Notification.requestPermission, noopFunc)
 context.reverso.net##+js(remove-class, blocked, .left-content > section#examples-content > .example.blocked)
 context.reverso.net##+js(set-local-storage-item, detailedview-clicks, 5)
+coolinarika.com##+js(trusted-click-element, button[data-role="necessary"], '', 1000)
 coolrom.com##+js(aopr, alert)
 coolrom.com##+js(set, confirm, falseFunc)
 coolrom.com##+js(trusted-set-cookie, alert_nord, 1.1795104241)
