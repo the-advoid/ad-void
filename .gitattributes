@@ -1,7 +1,8 @@
 *		  	 text=auto
 
 docs/**  -linguist-documentation
-*.txt    linguist-detectable linguist-language="Adblock Filter List" eol=lf
-*.adbt   linguist-detectable linguist-language="Adblock Filter List" eol=lf
+*.txt    linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored linguist-language="Adblock Filter List" eol=lf
+*.adbt   linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored linguist-language="Adblock Filter List" eol=lf
+
 *.adbm   linguist-language=JSON
 *.faq    linguist-language=JSON eol=lf
