@@ -12,6 +12,31 @@
 <br>
 
 <div align="center">
+  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List&amp;theme=dark"/>
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
+  </picture>
+</a>
+  <br>
+  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/yearly?language=Adblock%20Filter%20List&amp;theme=dark"/>
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/yearly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
+  </picture>
+ </a>
+  <br>
+  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/weekly?language=Adblock%20Filter%20List&amp;theme=dark"/>
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/weekly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
+  </picture>
+</a>
+</div>
+
+<br>
+
+<div align="center">
   <a href="https://github.com/the-advoid/ad-void/tree/main/AdVoid.Core.txt"><img alt="AdVoid.Core file size badge - lightweight ad-block filter by Igor Dimitrijević (@igorskyflyer)" src="https://custom-icon-badges.herokuapp.com/github/size/the-advoid/ad-void/AdVoid.Core.txt?style=flat-square&logo=database&logoColor=white&color=269900&label=Size"></a>
   <a href="https://www.jsdelivr.com/package/gh/the-advoid/ad-void"><img src="https://data.jsdelivr.com/v1/package/gh/the-advoid/ad-void/badge" alt="AdVoid CDN badge - fast, reliable ad-block filter list by Igor Dimitrijević (@igorskyflyer), hosted on jsDelivr for global privacy protection"></a>
   <a href="https://github.com/the-advoid/ad-void/tree/main/LICENSE"><img alt="AdVoid license badge - GPL-3.0-or-later licensed by Igor Dimitrijević (@igorskyflyer), open-source ad-block innovation" src="https://img.shields.io/github/license/the-advoid/ad-void?style=flat-square&label=License"></a>
