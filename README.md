@@ -18,7 +18,6 @@
     <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/yearly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
   </picture>
  </a>
-  <br>
   <a href="https://trendshift.io/repositories/139606" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/monthly?language=Adblock%20Filter%20List&amp;theme=dark"/>
@@ -32,7 +31,6 @@
     <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/weekly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
   </picture>
 </a>
-  <br>
     <a href="https://trendshift.io/repositories/139606" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List&amp;theme=dark"/>
