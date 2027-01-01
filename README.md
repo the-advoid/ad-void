@@ -12,26 +12,25 @@
 <br>
 
 <div align="center">
-  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List&amp;theme=dark"/>
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
-  </picture>
-</a>
-  <br>
-  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
+  <a href="https://trendshift.io/repositories/139606" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/yearly?language=Adblock%20Filter%20List&amp;theme=dark"/>
     <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/yearly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
   </picture>
  </a>
   <br>
-  <a href="https://trendshift.io/repositories/139606?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-139606" target="_blank" rel="noopener noreferrer">
+  <a href="https://trendshift.io/repositories/139606" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/weekly?language=Adblock%20Filter%20List&amp;theme=dark"/>
     <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/weekly?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
   </picture>
 </a>
+    <a href="https://trendshift.io/repositories/139606" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List&amp;theme=dark"/>
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/139606/daily?language=Adblock%20Filter%20List" alt="the-advoid/ad-void | Trendshift" width="250" height="55"/>
+  </picture>
+    </a>
 </div>
 
 <br>
